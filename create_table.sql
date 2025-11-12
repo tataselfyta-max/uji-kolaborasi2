@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS bagtime_db;
+
+USE bagtime_db;
+
+CREATE TABLE IF NOT EXISTS agenda (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    no VARCHAR(50) NOT NULL,
+    agenda VARCHAR(255) NOT NULL,
+    hari VARCHAR(20) NOT NULL,
+    tanggal DATE NOT NULL
+);
